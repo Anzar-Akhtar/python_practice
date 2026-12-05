@@ -1,6 +1,6 @@
 # ques1:- square of the number
-sq = lambda x: x*x
-print(sq(3))
+# sq = lambda x: x*x
+# print(sq(3))
 
 # ques2:- cube of the number
 cube = lambda x: x*x*x
