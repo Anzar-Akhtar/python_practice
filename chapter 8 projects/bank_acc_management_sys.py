@@ -86,88 +86,88 @@ def deposit_money():
         if found == False:
             print("Account Not found!")
 
-def withdrawl_money():
-    print("\n==== WITHDRAWL MONEY ====\n")
+# def withdrawl_money():
+#     print("\n==== WITHDRAWL MONEY ====\n")
 
-    acc_no = int(input("Enter Your Account No. to Withdrawl Money: "))
+#     acc_no = int(input("Enter Your Account No. to Withdrawl Money: "))
 
-    if len(accounts) == 0:
-        print("No Account Available!")
+#     if len(accounts) == 0:
+#         print("No Account Available!")
 
-    else:
-        found = False
-        for account in accounts:
-            if(acc_no == account["acc_no"]):
-                with_mon = float(input("Enter the Amount you wants to Withdrawl: "))
+#     else:
+#         found = False
+#         for account in accounts:
+#             if(acc_no == account["acc_no"]):
+#                 with_mon = float(input("Enter the Amount you wants to Withdrawl: "))
 
-                if with_mon == 0:
-                    print("Withdrawl Money can't be zero!")
+#                 if with_mon == 0:
+#                     print("Withdrawl Money can't be zero!")
 
-                elif with_mon < 0:
-                    print("Withdrawl Money can't be Negative")
+#                 elif with_mon < 0:
+#                     print("Withdrawl Money can't be Negative")
 
-                elif with_mon > account["balance"]:
-                    print("Insufficient Balance! Please Enter Valid Money")
+#                 elif with_mon > account["balance"]:
+#                     print("Insufficient Balance! Please Enter Valid Money")
 
-                else:
-                    account["balance"] -= with_mon
-                    print("\n==== AMOUNT WITHDRAWL ====\n")
-                found = True
+#                 else:
+#                     account["balance"] -= with_mon
+#                     print("\n==== AMOUNT WITHDRAWL ====\n")
+#                 found = True
 
-        if found == False:
-            print("Account Not Found!")
+#         if found == False:
+#             print("Account Not Found!")
 
-def check_bal():
-    print("\n==== CHECK BALANCE ====\n")
+# def check_bal():
+#     print("\n==== CHECK BALANCE ====\n")
 
-    search_bal = int(input("Enter Your Account No. to check Balance: "))
+#     search_bal = int(input("Enter Your Account No. to check Balance: "))
 
-    if len(accounts) == 0:
-        print("No Account Available!")
+#     if len(accounts) == 0:
+#         print("No Account Available!")
 
-    else:
-        found = False
-        for account in accounts:
-            if(search_bal == account["acc_no"]):
-                print("Your Account Balance is: ", account["balance"])
-                found = True
+#     else:
+#         found = False
+#         for account in accounts:
+#             if(search_bal == account["acc_no"]):
+#                 print("Your Account Balance is: ", account["balance"])
+#                 found = True
 
-        if found == False:
-            print("Account Not found!")
+#         if found == False:
+#             print("Account Not found!")
 
-def update_acc():
-    print("\n==== UPDATE MONEY ====\n")
+# def update_acc():
+#     print("\n==== UPDATE MONEY ====\n")
 
-    acc_no = int(input("Enter Your Account No. to Update Account: "))
+#     acc_no = int(input("Enter Your Account No. to Update Account: "))
 
-    if len(accounts) == 0:
-        print("No Account Available!")
+#     if len(accounts) == 0:
+#         print("No Account Available!")
 
-    else:
-        found = False
-        for account in accounts:
-            if(acc_no == account["acc_no"]):
-                new_name = input("Enter Your New Name: ")
-                new_age = int(input("Enter Your New Age: "))
-                new_acc_type = input("Enter Your New Account Type: ")
+#     else:
+#         found = False
+#         for account in accounts:
+#             if(acc_no == account["acc_no"]):
+#                 new_name = input("Enter Your New Name: ")
+#                 new_age = int(input("Enter Your New Age: "))
+#                 new_acc_type = input("Enter Your New Account Type: ")
 
 
-                account["name"] = new_name
-                account["age"] = new_age
-                account["acc_type"] = new_acc_type
+#                 account["name"] = new_name
+#                 account["age"] = new_age
+#                 account["acc_type"] = new_acc_type
 
-                print("\n==== ACCOUNT UPDATED SUCCESSFULLY ====\n")
+#                 print("\n==== ACCOUNT UPDATED SUCCESSFULLY ====\n")
 
-                print("Account No.:", account["acc_no"])
-                print("Updated Name:", account["name"])
-                print("Updated Age:", account["age"])
-                print("Updated Account Type:", account["acc_type"])
-                print("Balance:", account["balance"])
+#                 print("Account No.:", account["acc_no"])
+#                 print("Updated Name:", account["name"])
+#                 print("Updated Age:", account["age"])
+#                 print("Updated Account Type:", account["acc_type"])
+#                 print("Balance:", account["balance"])
 
-                found = True
+#                 found = True
 
-        if found == False:
-            print("Account Not found!")
+#         if found == False:
+#             print("Account Not found!")
 
 def delete_acc():
     print("\n==== DELETE ACCOUNT ====\n")
