@@ -9,7 +9,6 @@ print(car1)
 print(car2)
 
 
-
 class Student:
     pass
 
