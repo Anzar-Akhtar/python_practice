@@ -8,6 +8,5 @@ elif amount > balance:
     print("Insufficient balance")
 else:
     balance = balance - amount
-    print("withdrawl Successful")
+    print("\n====withdrawl Successful====\n")
     print("Remaining Balance:", balance)
-    
